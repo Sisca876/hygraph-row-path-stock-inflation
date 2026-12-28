@@ -1,24 +1,8 @@
 {
-  "name": "sanity-webhook-sync",
-  "version": "1.0.0",
+  "name": "hygraph-row-path-stock-inflation",
   "private": true,
-  "type": "module",
+  "description": "Isolated repro: bundle joins inflate consumer stock totals per BundleItem row path (offline fixture, live proof labelled separately)",
   "scripts": {
-    "test": "node test.js"
-  },
-  "dependencies": {
-    "@sanity/webhook": "^4.0.4"
+    "test": "node repro.js"
   }
 }
-
-
-
-
-
-
-
-
-
-
-
-
