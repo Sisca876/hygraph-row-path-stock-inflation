@@ -1,0 +1,6 @@
+config,row_path,bundle_count,fixed_2x,qty_mult,correct,observed_naive,error_row_path
+1,280,280,280,280,140,280,0
+third,400,400,300,400,150,400,0
+fourth,490,490,350,630,175,490,0
+fifth,630,590,470,850,235,630,0
+scale,15347,14818,12550,29461,6275,15347,0
