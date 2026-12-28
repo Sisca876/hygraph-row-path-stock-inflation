@@ -96,7 +96,8 @@ bug claim: Hygraph returned relations exactly as modeled.
 
 Published 28 Dec 2026 as a public repro:
 https://github.com/Sisca876/hygraph-row-path-stock-inflation
-CI (GitHub Actions, Node 24) runs `node repro.js` on every push.
+CI (GitHub Actions) runs `npm test`, which runs `node repro.js`,
+on every push to main.
 The Hygraph Creator Program pitch itself has not been submitted.
 CI green proves the offline repro runs on a clean machine; it is
 not third-party human validation and not Hygraph confirmation.
