@@ -1,0 +1,6 @@
+naive=280 correct=140 bundleAvailable=40
+thirdItem naive=400 correct=150
+fourthConfig naive=490 correct=175 availability=40,10,5
+fifthConfig naive=630 correct=235 availability=40,10,5,10
+scaleConfig variants=72 bundles=16 rows=102 naive=15347 predicted=15347 correct=6275 availability=2,8,7,21,40,15,22,4,30,4,19,4,20,5,6,0
+PASS isolated repro 280 vs 140, availability 40, third-item 400 vs 150, fourth-config 490 vs 175, fifth-config 630 vs 235, scale 15347 vs 6275
