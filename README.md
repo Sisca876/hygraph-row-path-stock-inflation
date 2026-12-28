@@ -4,6 +4,10 @@ Single-file reproduction for the Hygraph Creator Program pitch
 "Row-Path Stock Inflation in Hygraph: Why Bundle Joins Inflate Totals
 by 2.0x-2.8x, Never by a Fixed Multiplier". Self-initiated sample by
 Ali (GitHub Sisca876); no published byline yet.
+All ratio, availability-40, and scale numbers below are from an
+OFFLINE synthetic fixture (Mug 100, Shirt 40); no live Hygraph
+project was queried for those ratios or scale figures. Live proof
+is labelled separately below.
 Ratio audit (all OFFLINE configs): 280/140=2.0x, 400/150=2.67x,
 490/175=2.8x, 630/235=2.68x, scale 15347/6275=2.45x -- every ratio
 inside the title's 2.0x-2.8x range, none fixed. The live consumer
@@ -12,7 +16,7 @@ report ratio is 280/140=2.0x only; the range is offline.
 ## Run
 
 Requires Node.js only (tested v24.22.1, 28 Dec 2026). No dependencies,
-no Hygraph account, no token, no network calls:
+no Hygraph account, no token, no network calls, exit code 0 on PASS:
 
 ```bash
 node repro.js
